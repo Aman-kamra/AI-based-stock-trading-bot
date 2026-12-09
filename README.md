@@ -3,7 +3,7 @@
 An AI-powered stock trading bot that predicts next-day price direction (UP/DOWN) 
 using Machine Learning, technical indicators, and news sentiment analysis.
 
-🌐 **Live App:** https://trading-bot-taksa.streamlit.app/
+
 
 ---
 
